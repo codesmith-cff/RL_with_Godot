@@ -65,10 +65,11 @@ If it stops with **"Setup stopped because the command above failed"**, check you
 ## Step 6: Open the project in Godot
 
 1. Open Godot. The Project Manager appears.
-2. Click **Import**, then find the project folder and choose `project.godot`.
-3. Click **Import** (or **Import & Edit**). The project is called **Flappy Bird AI Starter**.
+2. Click **Import**. A file window opens.
+3. Go into the project folder and choose the file called `project.godot`. It's the only file you need to pick.
+4. Click **Import** (or **Import & Edit**).
 
-The first time, Godot takes a little while to set the project up.
+The project now shows in Godot's list as **Flappy Bird AI Starter**. Next time, open it by double-clicking that name. The first time, Godot takes a little while to set the project up.
 
 ## Step 7: Check that everything works
 
