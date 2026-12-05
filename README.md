@@ -31,9 +31,17 @@ Already have a different Python? That's fine: keep it and install 3.12 as well. 
 
 ## Step 3: Put the project folder on your computer
 
-Your teacher will give you this folder, or a link to download it. Put it somewhere you can find again, like your Documents folder. If it came as a `.zip` file, unzip it first.
+You're probably reading this on the project's GitHub page. Download the project from there:
 
-The folder you want is the one that contains `project.godot`, `setup_ai.py`, `train.py` and `watch.py`.
+1. Near the top of the page, click the green **Code** button, then click **Download ZIP**.
+2. Unzip the file you downloaded (`RL_with_Godot-main.zip`, usually in your Downloads folder):
+   - **Windows:** right-click the `.zip` file, choose **Extract All**, then click **Extract**.
+   - **Mac:** double-click the `.zip` file.
+3. Move the unzipped folder somewhere you can find again, like your Documents folder.
+
+If your teacher gave you the project another way (on a USB drive or a shared drive, for example), copy that folder to your Documents folder instead.
+
+The folder you want is the one that contains `project.godot`, `setup_ai.py`, `train.py` and `watch.py`. On Windows, unzipping can put a folder inside another folder with the same name: open folders until you see those files.
 
 ## Step 4: Open a terminal in the project folder
 
