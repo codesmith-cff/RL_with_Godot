@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Training output
+logs/
+__pycache__/
+.venv/
+
+# Birds saved by train.py
+saved_birds/
+
+# macOS
+.DS_Store

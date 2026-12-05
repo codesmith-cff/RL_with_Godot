@@ -1,0 +1,7 @@
+# Python packages for training and watching the AI bird.
+# Installed by setup_ai.py. Tested with Python 3.10 on macOS.
+godot-rl==0.8.2
+stable-baselines3==2.4.0
+gymnasium==1.0.0
+# torch is installed automatically by stable-baselines3. It is not pinned,
+# so each computer gets a version that supports it.
