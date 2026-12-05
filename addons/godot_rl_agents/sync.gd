@@ -95,6 +95,11 @@ func _initialize_training_agents():
 			_handshake()
 			_send_env_info()
 		else:
+			# Course change: with no training script running, a person is
+			# playing with the keyboard, so play at normal speed. speed_up
+			# only applies while a training script is connected.
+			Engine.time_scale = 1.0
+			Engine.physics_ticks_per_second = 60
 			push_warning(
 				"Couldn't connect to Python server, using human controls instead. ",
 				"Did you start the training server using e.g. `gdrl` from the console?"
