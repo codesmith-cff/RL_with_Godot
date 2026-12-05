@@ -18,9 +18,16 @@ Before your first lesson, follow the steps below to get your computer ready. It 
 
 ## Step 2: Install Python
 
-1. Go to [python.org/downloads](https://www.python.org/downloads/) and download the latest Python 3 (3.10 or newer).
-2. Run the installer.
+You need **Python 3.12**. Newer versions (3.13 and up) don't work with the AI tools yet, so don't use the big "Download" button on python.org: it gives you the newest version.
+
+1. Go to the [Python 3.12.10 download page](https://www.python.org/downloads/release/python-31210/) and scroll down to **Files**.
+2. Download the installer for your computer:
+   - **Windows:** **Windows installer (64-bit)**. Use this one even on a laptop with a Snapdragon or other ARM chip: the AI tools don't have an ARM64 version.
+   - **Mac:** **macOS 64-bit universal2 installer**.
+3. Run the installer.
    - **Windows:** on the first screen, tick the box that says **Add python.exe to PATH** before you click Install.
+
+Already have a different Python? That's fine: keep it and install 3.12 as well. Setup finds Python 3.12 by itself. (Python 3.10 and 3.11 also work, if you already have one of those.)
 
 ## Step 3: Put the project folder on your computer
 
@@ -108,7 +115,8 @@ Your birds are saved in the `saved_birds` folder. You can stop training at any t
 | Mac: `command not found: python` | Use `python3`, not `python`. |
 | Windows: `python` is not recognized, or the Microsoft Store opens | Try `py` in place of `python` (for example `py train.py`). If that doesn't work either, run the Python installer again and tick **Add python.exe to PATH**. |
 | "The AI tools are not installed yet." | Run setup (Step 5). |
-| "This needs Python 3.10 or newer." | Install a newer Python (Step 2). |
+| "The AI packages need Python 3.12" | Install Python 3.12 (Step 2), then run setup again. |
+| Setup fails with "No matching distribution found" or "ResolutionImpossible" | Your Python is too new. Install Python 3.12 (Step 2), then run setup again: it switches to 3.12 by itself. |
 | The terminal says it can't find `setup_ai.py` or `train.py` | Your terminal isn't in the project folder. Do Step 4 again. |
 | You pressed Play but the terminal never says "Connected to Godot." | You probably pressed Play first. Stop the game (F8), start the script, wait for the "Now press Play" message, then press Play. |
 | "The game didn't connect within a minute" | The script waits about a minute for you to press Play. Run it again and press Play as soon as you see "Now press Play". |

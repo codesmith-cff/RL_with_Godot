@@ -1,5 +1,9 @@
 # Python packages for training and watching the AI bird.
-# Installed by setup_ai.py. Tested with Python 3.10 on macOS.
+# Installed by setup_ai.py. Needs Python 3.10, 3.11 or 3.12: godot-rl 0.8.2
+# requires stable-baselines3 2.4.0, which needs numpy older than 2.0, and that
+# numpy has no packages for Python 3.13 or newer.
+# Tested: full install with Python 3.10 on macOS. Dry-run install resolves for
+# Python 3.10 to 3.12 on Windows (x64) and macOS (Apple silicon).
 godot-rl==0.8.2
 stable-baselines3==2.4.0
 gymnasium==1.0.0
